@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/white"
+    android:id="@+id/main"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".adminUI.AdminDashboardActivity">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/teal_700"
+        android:padding="16dp">
+
+        <!-- Left: Text -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ADMIN-"
+                    android:textSize="18sp"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvCompanyName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AcuRestro"
+                    android:layout_marginStart="4dp"
+                    android:textSize="18sp"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AcuRestro Id: "
+                    android:textSize="14sp"
+                    android:textColor="@android:color/white" />
+
+                <TextView
+                    android:id="@+id/tvAdminId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="00"
+                    android:textSize="14sp"
+                    android:textColor="@android:color/white" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/adminProfileImage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="8dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/korea" />
+
+    </LinearLayout>
+
+
+    <!-- Center Aligned Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="16dp"
+            android:gravity="center">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAccount"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_account"
+                android:text="My Account" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnItemMaster"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_item_master"
+                android:text="Item Master" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnProfile"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_profile"
+                android:text="Create Outlet" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBarcodePrint"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_barcode"
+                android:text="Customer Display" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReports"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_reportss"
+                android:text="Reports" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnInventory"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_inventory"
+                android:text="Inventory" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCoupon"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_coupon"
+                android:text="Coupon" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPrinterSetting"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_barcode"
+                android:text="Printer Settings" />
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSetting"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_settings"
+                android:text="Update Password" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@android:color/white"
+                app:icon="@drawable/ic_logout"
+                android:text="Logout" />
+
+        </GridLayout>
+
+
+    </LinearLayout>
+
+    <!-- Footer Section -->
+    <TextView
+        android:id="@+id/tvEnquiry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:gravity="center"
+        android:background="#FFA726"
+        android:text="Any Query or Questions? Write us! We would love to hear from you!"
+        android:textColor="@android:color/white" />
+</LinearLayout>
+

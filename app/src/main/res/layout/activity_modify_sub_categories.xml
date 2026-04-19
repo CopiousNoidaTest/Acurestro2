@@ -1,0 +1,388 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dialog_bg"
+    android:orientation="vertical"
+    android:elevation="8dp"
+    android:weightSum="1"
+    tools:context=".adminUI.ModifySubCategoriesActivity">
+
+    <!-- Parent Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Title Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:background="@color/teal_700"
+            android:paddingVertical="10dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Modify Sub Category"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center_vertical"/>
+        </LinearLayout>
+
+        <!-- Close Button Section -->
+        <LinearLayout
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:background="@color/grey">
+
+            <ImageView
+                android:id="@+id/btnModSubClose"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_close"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- Main Content Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Category Name Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/edtCategoryNameLayoutModSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Sub Category Name"
+            app:boxStrokeColor="@color/teal_700"
+            app:hintTextColor="@color/teal_700">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtCategoryNameModSub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:textSize="16sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Item Pricing Section -->
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Item Pricing"-->
+<!--            android:textSize="16sp"-->
+<!--            android:textColor="@color/teal_700"-->
+<!--            android:textStyle="bold"-->
+<!--            android:layout_marginTop="8dp"/>-->
+
+<!--        <RadioGroup-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:layout_marginBottom="12dp">-->
+
+<!--            <RadioButton-->
+<!--                android:id="@+id/radioIncludeModSub"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Include"-->
+<!--                app:buttonTint="@color/teal_700"-->
+<!--                android:textSize="14sp"/>-->
+
+<!--            <RadioButton-->
+<!--                android:id="@+id/radioExcludeModSub"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Exclude"-->
+<!--                android:textSize="14sp"-->
+<!--                app:buttonTint="@color/teal_700"-->
+<!--                android:layout_marginStart="16dp"/>-->
+<!--        </RadioGroup>-->
+
+        <!-- Taxes Section -->
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Taxes"-->
+<!--            android:textSize="16sp"-->
+<!--            android:textColor="@color/teal_700"-->
+<!--            android:textStyle="bold"/>-->
+
+        <LinearLayout
+            android:id="@+id/taxLayoutModSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="8dp">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="300dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CGST (2.5%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SGST (2.5%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VAT (18.9%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CGST1 (6%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SGST1 (6%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nil (0%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cgst 1 (6%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VAT 15% (MRU) (15%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VAT (18%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Igst (5%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tax (9%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="tax new (3%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CGST (9%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="sgst@14 (14%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CGST@9% (Inclusive) (9%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CGST@14%(Inclusive) (14%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SGST@14%(INCLUSIVE) (14%)"
+                        app:buttonTint="@color/teal_700"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SGST@9% (INCLUSIVE) (9%)"
+                        app:buttonTint="@color/teal_700"/>
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llExcludeLayoutModSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="8dp">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:buttonTint="@color/teal_700"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="Service Charge (10%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="text (2.5%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="hibkhz (2.5%)"/>
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="GST Ex (5%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="bfbosh (12%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="CGST P (2%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="Sales Tax (9%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="CGST EX (2.5%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="cgst@14% (14%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="cgst@9% (exclusive) (9%)" />
+
+                    <CheckBox
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:buttonTint="@color/teal_700"
+                        android:text="sgst@9% (exclusive) (9%)" />
+
+                </LinearLayout>
+            </ScrollView>
+
+
+        </LinearLayout>
+
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Selected Taxes apply for all outlets."-->
+<!--            android:textSize="14sp"-->
+<!--            android:textColor="@color/red"-->
+<!--            android:layout_marginBottom="8dp"/>-->
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <!-- ✅ Add Button (Always Visible) -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCategoryUpdateModSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UPDATE"
+            android:layout_weight="1"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/teal_700"
+            android:textColor="@color/white"
+            android:layout_margin="12dp"/>
+
+        <!-- ✅ Add Button (Always Visible) -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCategoryDeleteModSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="dELETE"
+            android:textSize="16sp"
+            android:layout_weight="1"
+            android:textStyle="bold"
+            android:backgroundTint="@color/red"
+            android:textColor="@color/white"
+            android:layout_margin="12dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

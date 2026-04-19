@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#800080</color>
+    <color name="green">#003a1f</color>
+    <color name="purple_700">#6200EE</color>
+    <color name="teal_700">#002765</color>
+    <color name="grey">#D3D3D3</color>
+    <color name="darkGreen">#002765</color>
+    <color name="holo_green_dark">#002765</color>
+    <color name="light_gray">#F2F2F2</color>
+    <color name="sky_blue">#4F75FE</color>
+    <color name="lightGray">#F5F5F5</color>
+    <color name="red">#FF0000</color>
+    <color name="payment_color_2">#FF9800</color>
+    <color name="payment_color_3">#008000</color>
+    <color name="payment_color_4">#8AEF8A</color>
+    <color name="switch_track_color">#55DB58</color>
+
+
+
+    <!-- ADD these colors in same file (no extra <resources>) -->
+    <color name="bg_color">#FFFFFF</color>
+    <color name="text_color">#000000</color>
+
+
+
+    <color name="test1">#076CB8</color>
+    <color name="test2">#43AEFA</color>
+
+
+
+
+
+</resources>

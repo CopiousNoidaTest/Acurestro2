@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature android:name="android.hardware.usb.host" />
+
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_CONNECT"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+
+    <!-- Android 12+ -->
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+
+<!--    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />-->
+
+<!--    <uses-permission-->
+<!--        android:name="android.permission.READ_EXTERNAL_STORAGE"-->
+<!--        android:maxSdkVersion="32" />-->
+<!--    <uses-permission-->
+<!--        android:name="android.permission.QUERY_ALL_PACKAGES"-->
+<!--        tools:ignore="QueryAllPackagesPermission" />-->
+<!--    <uses-permission-->
+<!--        android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"-->
+<!--        tools:ignore="ProtectedPermissions" />-->
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <queries>
+        <package android:name="net.nyx.printerservice" />
+    </queries>
+    <queries>
+        <package android:name="com.sunmi.scanner" />
+        <package android:name="com.sunmi.sunmiqrcodescanner" />
+    </queries>
+    <queries>
+        <package android:name="woyou.aidlservice.jiuiv5" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AcuRestro"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AcuRestro"
+        tools:targetApi="31">
+
+        <!-- ✅ SERVICE MUST BE INSIDE APPLICATION -->
+        <service
+            android:name=".printerCon.BluetoothPrinterService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+        <activity
+            android:name=".printerCon.BluetoothPrinterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".UI.NewTableDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.TemplateManagerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.BuyerInventoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.SupplierActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AddInventoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminCouponActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.NewTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.SearchProductActivity"
+            android:exported="false" />
+        <!-- <activity -->
+        <!-- android:name=".UI.ProductSearchActivity" -->
+        <!-- android:exported="false" -->
+        <!-- android:theme="@style/Theme.AcuRestro" /> -->
+        <!-- <activity -->
+        <!-- android:name=".UI.TableActivity" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".UI.CashCounterPrintrerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.KOT_ReciptActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.PrinterSettingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.StartOrderTabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.NavSettingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ImportCSVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.PaymentTypeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.CashierWiseReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ItemWiseReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.CategoriesItemWiseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.DayWiseReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.SalesReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.SalesSummaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.CancelOrderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ModifyItemChildActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminChildActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AddItemProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ModifySubCategoriesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ModifyCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AddSubCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.SubCategoryListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminSubcategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AddCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.BarcodeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.LogOutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.CouponActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.InventoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ReportsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.ItemMasterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.MyAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".adminUI.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.ReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.PendingOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.HistoryDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.OrderDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.OrderHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.RecentOrderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.ReciptActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.CheckoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.StartOrderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.HomeActivity"
+            android:exported="false"
+            android:label=""
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.SaloonActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.SaloonServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UI.SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

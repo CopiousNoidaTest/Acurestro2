@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".adminUI.CashierWiseReportActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/teal_700"
+        android:elevation="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingEnd="8dp"
+            android:weightSum="1">
+
+            <!-- Back Arrow -->
+            <ImageView
+                android:id="@+id/imgReportBack"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:contentDescription="Back"
+                android:padding="8dp"
+                android:src="@drawable/ic_arrow_back" />
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:text="User Wise Sales Report"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+<!--    &lt;!&ndash; Date pickers &ndash;&gt;-->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:layout_margin="12dp"-->
+<!--        android:gravity="center">-->
+
+<!--        <EditText-->
+<!--            android:id="@+id/startDate"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_height="48dp"-->
+<!--            android:hint="Start Date"-->
+<!--            android:drawableEnd="@drawable/ic_calendar"-->
+<!--            android:padding="10dp"-->
+<!--            android:background="@drawable/bg_date_input"-->
+<!--            android:focusable="false" />-->
+
+<!--        <View-->
+<!--            android:layout_width="8dp"-->
+<!--            android:layout_height="match_parent" />-->
+
+<!--        <EditText-->
+<!--            android:id="@+id/endDate"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_height="48dp"-->
+<!--            android:hint="End Date"-->
+<!--            android:drawableEnd="@drawable/ic_calendar"-->
+<!--            android:padding="10dp"-->
+<!--            android:background="@drawable/bg_date_input"-->
+<!--            android:focusable="false" />-->
+<!--    </LinearLayout>-->
+
+    <!-- Search button -->
+
+<!--    &lt;!&ndash; Sales boxes &ndash;&gt;-->
+<!--    <androidx.appcompat.widget.AppCompatButton-->
+<!--        android:id="@+id/btnDatewiseUserDetails"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="48dp"-->
+<!--        android:backgroundTint="#009688"-->
+<!--        android:text="Search"-->
+<!--        android:textColor="@android:color/white"-->
+<!--        android:textStyle="bold" />-->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCashierName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:listitem="@layout/item_cashier_name"/>
+
+</LinearLayout>

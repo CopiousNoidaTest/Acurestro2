@@ -1,0 +1,186 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:background="#E9F5F4">
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:background="@color/teal_700">
+
+        <ImageView
+            android:id="@+id/imgBackReport"
+            android:layout_width="36dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@android:color/white"
+            android:layout_gravity="center_vertical" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Item Wise Report"
+            android:textColor="@android:color/white"
+            android:paddingStart="10dp"
+            android:textSize="18sp"
+            android:layout_gravity="center_vertical"/>
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Scrollable Content -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- User Selection -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Search User"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="4dp" />
+
+                <LinearLayout
+                    android:id="@+id/llAll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/search_bar_bg"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:id="@+id/userSearchEditText"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@android:color/transparent"
+                        android:hint="ALL"
+                        android:inputType="text"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey" />
+
+                    <ImageView
+                        android:id="@+id/dropdownIcon"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginStart="8dp"
+                        android:contentDescription="Dropdown Icon"
+                        android:src="@drawable/arrow_down_float"
+                        app:tint="@color/black" />
+                </LinearLayout>
+            </LinearLayout>
+
+
+            <!-- Date Range -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp"
+                android:gravity="center">
+
+                <EditText
+                    android:id="@+id/etFromDateCa"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="From Date"
+                    android:textSize="16sp"
+                    android:focusable="false"
+                    android:drawableEnd="@drawable/ic_calendar"
+                    android:padding="12dp"
+                    android:background="@drawable/bg_border"/>
+
+                <View
+                    android:layout_width="12dp"
+                    android:layout_height="match_parent"/>
+
+                <EditText
+                    android:id="@+id/etToDateCa"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="To Date"
+                    android:textSize="16sp"
+                    android:focusable="false"
+                    android:drawableEnd="@drawable/ic_calendar"
+                    android:padding="12dp"
+                    android:background="@drawable/bg_border"/>
+            </LinearLayout>
+
+            <!-- Search Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSearchCa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Search"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@color/white"
+                android:layout_marginTop="16dp"
+                android:padding="12dp" />
+
+            <!-- Items Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/teal_700"
+                android:text="Items"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:padding="12dp"
+                android:layout_marginTop="16dp" />
+
+            <!-- Sample Items (Use RecyclerView for real data) -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvItemWiseRepo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="8dp"
+                tools:listitem="@layout/item_category_wiese">
+
+            </androidx.recyclerview.widget.RecyclerView>
+
+            <!-- Items Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/teal_700"
+                android:text="Catagories"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:padding="12dp"
+                android:layout_marginTop="16dp" />
+
+            <!-- Sample Items (Use RecyclerView for real data) -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvCategoriesRepo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="8dp"
+                tools:listitem="@layout/item_catagories_wisess">
+
+            </androidx.recyclerview.widget.RecyclerView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<LinearLayout android:id="@+id/paymentListContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="4dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/tvTableNameAdmin"
+        style="@style/PaymentItemStyle"
+        android:text="Table Name"/>
+
+</LinearLayout>

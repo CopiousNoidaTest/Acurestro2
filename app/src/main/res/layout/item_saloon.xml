@@ -1,0 +1,25 @@
+<!-- Row 1 -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_margin="4dp"
+    android:gravity="center_vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/tvHairItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Hair spa"
+        android:textSize="16sp"
+        android:layout_weight="1"
+        android:textColor="#000000" />
+
+    <Spinner
+        android:id="@+id/spnUser"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:background="@drawable/spinner_background"
+        android:spinnerMode="dropdown" />
+</LinearLayout>

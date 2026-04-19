@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/recentOrder"
+        android:title="Recent Order"
+        android:icon="@drawable/ic_recent_order"/>
+
+    <item
+        android:id="@+id/orderHistory"
+        android:title="Order History"
+        android:icon="@drawable/ic_reportss"/>
+
+    <item
+        android:id="@+id/report"
+        android:title="Order Reports"
+        android:icon="@drawable/repo"/>
+
+    <item
+        android:id="@+id/print_settings"
+        android:title="Printer Settings"
+        android:icon="@drawable/print"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Logout"
+        android:icon="@drawable/log"/>
+</menu>

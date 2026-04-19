@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_bg"
+    android:orientation="vertical">
+
+    <!-- Parent Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Title Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:background="@color/teal_700"
+            android:paddingVertical="10dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Customer Details"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center_vertical"/>
+        </LinearLayout>
+
+        <!-- Close Button Section -->
+        <LinearLayout
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:background="@color/grey">
+
+            <ImageView
+                android:id="@+id/btnClose"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_close"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dp">
+
+        <!-- Search Box and ListView Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/light_gray"
+            android:padding="4dp">
+
+            <!-- Search Box -->
+            <EditText
+                android:id="@+id/etSearchPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Search By Phone"
+                android:textColorHint="@color/black"
+                android:inputType="number"
+                android:background="@android:drawable/editbox_background"
+                android:padding="4dp"
+                android:imeOptions="actionDone"
+                android:drawableEnd="@drawable/ic_search"/>
+
+            <!-- ListView (Now inside search container) -->
+            <ListView
+                android:id="@+id/listView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:background="@color/white"
+                android:divider="@android:color/darker_gray"
+                android:dividerHeight="1dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- Form Fields -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Name"
+                android:textColorHint="@color/black"
+                android:background="@android:drawable/editbox_background"
+                android:padding="8dp"/>
+
+            <EditText
+                android:id="@+id/etPhone"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:hint="Phone"
+                android:textColorHint="@color/black"
+                android:inputType="number"
+                android:background="@android:drawable/editbox_background"
+                android:padding="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <EditText
+                android:id="@+id/etAddress"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Address"
+                android:textColorHint="@color/black"
+                android:background="@android:drawable/editbox_background"
+                android:padding="8dp"/>
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Email"
+                android:textColorHint="@color/black"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:background="@android:drawable/editbox_background"
+                android:padding="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <EditText
+                android:id="@+id/etBirthDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Enter Birth date"
+                android:drawableEnd="@drawable/ic_calendar"
+                android:focusable="false"
+                android:clickable="true"
+                android:textColorHint="@color/black"
+                android:background="@android:drawable/editbox_background"
+                android:padding="8dp"/>
+
+            <EditText
+                android:id="@+id/etAnniversary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Enter Anniversary"
+                android:drawableEnd="@drawable/ic_calendar"
+                android:textColorHint="@color/black"
+                android:layout_marginStart="8dp"
+                android:focusable="false"
+                android:clickable="true"
+                android:background="@android:drawable/editbox_background"
+                android:padding="8dp"/>
+        </LinearLayout>
+
+
+        <EditText
+            android:id="@+id/etNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Note"
+            android:background="@android:drawable/editbox_background"
+            android:textColorHint="@color/black"
+            android:padding="8dp"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:weightSum="2">
+
+        <!-- Checkout Button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSkip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Skip"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/teal_700" />
+
+        <!-- Checkout Button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCompleteCheckout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CHECKOUT"
+            android:layout_weight="1"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/teal_700" />
+
+    </LinearLayout>
+
+</LinearLayout>

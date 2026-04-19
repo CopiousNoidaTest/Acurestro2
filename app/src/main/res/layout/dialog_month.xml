@@ -1,0 +1,132 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Header Fixed -->
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Title -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:background="@color/teal_700"
+            android:paddingVertical="10dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:text="Select Month"
+                android:layout_gravity="center"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Close Button Box -->
+        <LinearLayout
+            android:id="@+id/llMonthClose"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:background="@color/grey">
+
+            <ImageView
+                android:id="@+id/btnClosee"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- Scrollable Month List -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/headerLayout"
+        android:layout_above="@id/footerLayout"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DDDDDD"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Months -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView android:id="@+id/tvJan" style="@style/MonthItem" android:text="January" />
+                <TextView android:id="@+id/tvFeb" style="@style/MonthItem" android:text="February" />
+                <TextView android:id="@+id/tvMar" style="@style/MonthItem" android:text="March" />
+                <TextView android:id="@+id/tvApr" style="@style/MonthItem" android:text="April" />
+                <TextView android:id="@+id/tvMay" style="@style/MonthItem" android:text="May" />
+                <TextView android:id="@+id/tvJune" style="@style/MonthItem" android:text="June" />
+                <TextView android:id="@+id/tvJuly" style="@style/MonthItem" android:text="July" />
+                <TextView android:id="@+id/tvAug" style="@style/MonthItem" android:text="August" />
+                <TextView android:id="@+id/tvSep" style="@style/MonthItem" android:text="September" />
+                <TextView android:id="@+id/tvOct" style="@style/MonthItem" android:text="October" />
+                <TextView android:id="@+id/tvNov" style="@style/MonthItem" android:text="November" />
+                <TextView android:id="@+id/tvDecember" style="@style/MonthItem" android:text="December" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer Fixed Buttons -->
+    <LinearLayout
+        android:id="@+id/footerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:weightSum="2"
+        android:elevation="4dp"
+        android:background="@android:color/white">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDoneMonth"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Close"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/red"
+            android:textSize="16sp"
+            android:padding="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/monthSubmit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:backgroundTint="@color/teal_700"
+            android:text="Submit"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:padding="12dp" />
+    </LinearLayout>
+</RelativeLayout>

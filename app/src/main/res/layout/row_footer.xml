@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:padding="4dp">
+
+        <!-- 🔵 ID -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="2dp"
+            android:weightSum="2"
+            android:background="#F7F7F7">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ID"
+                android:textColor="#777"
+                android:layout_weight="1"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvFooterId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textStyle="bold"
+                android:layout_weight="1"
+                android:textSize="15sp"
+                android:paddingTop="2dp"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+
+        <!-- 🔵 TITLE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:padding="2dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Title"
+                android:layout_weight="1"
+                android:textColor="#777"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvFooterTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Footer Title"
+                android:layout_weight="1"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+
+        <!-- 🔵 VISIBILITY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:padding="2dp"
+            android:background="#F7F7F7">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visibility"
+                android:textColor="#777"
+                android:layout_weight="1"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvFooterVisibility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="All"
+                android:layout_weight="1"
+                android:textSize="15sp"
+                android:textColor="#444" />
+        </LinearLayout>
+
+
+        <!-- 🔵 CONTENT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:padding="2dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Content"
+                android:textColor="#777"
+                android:layout_weight="1"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvFooterContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Content data here..."
+                android:layout_weight="1"
+                android:textSize="15sp"
+                android:textColor="#444" />
+        </LinearLayout>
+
+
+
+<!--        &lt;!&ndash; 🔵 ACTION BUTTONS &ndash;&gt;-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:gravity="center"-->
+<!--            android:weightSum="3"-->
+<!--            android:layout_marginTop="4dp">-->
+
+<!--            <androidx.appcompat.widget.AppCompatButton-->
+<!--                android:id="@+id/btnEdit"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:text="Edit"-->
+<!--                android:backgroundTint="#2196F3"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:layout_marginEnd="6dp" />-->
+
+<!--            <androidx.appcompat.widget.AppCompatButton-->
+<!--                android:id="@+id/btnDelete"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:text="Delete"-->
+<!--                android:backgroundTint="#E53935"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:layout_marginEnd="6dp" />-->
+
+<!--            <androidx.appcompat.widget.AppCompatButton-->
+<!--                android:id="@+id/btnAssigned"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:text="Assigned To"-->
+<!--                android:backgroundTint="#43A047"-->
+<!--                android:textColor="@android:color/white" />-->
+
+<!--        </LinearLayout>-->
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

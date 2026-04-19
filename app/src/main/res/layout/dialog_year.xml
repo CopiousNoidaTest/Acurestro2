@@ -1,0 +1,182 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Title Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:background="@color/teal_700"
+            android:paddingVertical="10dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:text="Select Year"
+                android:layout_gravity="center"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Close Button Section -->
+        <LinearLayout
+            android:id="@+id/llCloseYear"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:background="@color/grey">
+
+            <ImageView
+                android:id="@+id/btnClosee"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_close"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginTop="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Scrollable Year List -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Year Options -->
+                <TextView
+                    android:id="@+id/tv2025"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2025"
+                    android:gravity="center"
+                    android:textColor="@color/black"
+                    android:padding="18dp"
+                    android:background="#F4EEF9" />
+
+                <TextView
+                    android:id="@+id/tv2026"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2026"
+                    android:gravity="center"
+                    android:textColor="@color/black"
+                    android:padding="18dp"
+                    android:background="#F4EEF9"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tv2027"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2027"
+                    android:gravity="center"
+                    android:textColor="@color/black"
+                    android:padding="18dp"
+                    android:background="#F4EEF9"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tv2028"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2028"
+                    android:gravity="center"
+                    android:textColor="@color/black"
+                    android:padding="18dp"
+                    android:background="#F4EEF9"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tv2029"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2029"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:textColor="@color/black"
+                    android:background="#F4EEF9"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tv2030"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2030"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:textColor="@color/black"
+                    android:background="#F4EEF9"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Footer Buttons (Fixed at Bottom) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            android:weightSum="2"
+            android:gravity="end">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnDoneYear"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Close"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/red"
+                android:textSize="16sp"
+                android:padding="12dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/yearSubmit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:backgroundTint="@color/teal_700"
+                android:text="Submit"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:padding="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>
