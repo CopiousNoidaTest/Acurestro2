@@ -126,7 +126,7 @@ import okhttp3.ResponseBody;
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
-
+//  Manish git test for
 //fix
 public class ReciptActivity extends AppCompatActivity {
 
